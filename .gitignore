@@ -1,0 +1,22 @@
+# Build output
+bin/
+
+# Java class files
+*.class
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# VS Code files
+.vscode/
+
+# IntelliJ files
+*.iml
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*~
